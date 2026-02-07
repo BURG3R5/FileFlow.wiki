@@ -1,0 +1,19 @@
+### Does FileFlow require root access?
+
+No, FileFlow does not require root access to function.
+
+### What permissions does FileFlow need and why?
+
+FileFlow dynamically requests read and write permissions for directories involved in the rules you create.
+
+Additionally, the following permissions are included in the app manifest but only utilized when triggered by the user:
+
+- [REQUEST_IGNORE_BATTERY_OPTIMIZATIONS](https://developer.android.com/reference/android/Manifest.permission#REQUEST_IGNORE_BATTERY_OPTIMIZATIONS) - to request exemption from background usage restrictions
+
+### What are some use-cases for FileFlow?
+
+Personally, I use FileFlow to re-organize files exported from various FOSS apps I use. They all have their own conventions and flavors, but I need a standard format for mirroring/cloud backups. This is what FileFlow is _made_ for.
+
+1. `AntennaPodBackup-\d{4}-\d{2}-\d{2}\.db` 🠂 `antennapod.db`
+2. `Loop Habits Backup \d{4}-\d{2}-\d{2} \d{6}\.db\.bin` 🠂 `habits.db`
+3. `TubularData-\d{8}_\d{6}\.zip` 🠂 `tubular.zip`
