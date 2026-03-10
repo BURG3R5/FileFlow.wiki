@@ -1,4 +1,4 @@
-For each rule, enter a regex pattern to match against files in the source folder, and a regex template to use while naming the files created in the destination folder.
+For each `MOVE` rule, enter a regex pattern to match against files in the source folder, and a regex template to use while naming the files created in the destination folder. For `DELETE_STALE` rules, the latter is not required.
 
 ## Patterns
 
@@ -13,7 +13,7 @@ trackbook-backup\.zip
 > [!IMPORTANT]
 > Escape special characters, like periods and parentheses.
 
-#### Target files starting a certain string and having a certain extension
+#### Target files starting with a certain string and having a certain extension
 
 ```regex
 AntennaPodBackup(.*)\.db
@@ -47,11 +47,19 @@ antennapod.db
 tubular${date}.zip
 ```
 
+> [!IMPORTANT]
+> `${folder}` is a special reference which will contain the name of the direct parent of the file being considered. This is useful for "flattening" rules (i.e., rules which scan subfolders, but don't recreate structure).
+> 
+> Example: for the file `/storage/emulated/0/Foo/Bar/Baz.png`, `${folder}` will be replaced by `Bar`.
+
 #### Dynamic template (indexed references)
 
 ```
 tubular$1.zip
 ```
+
+> [!TIP]
+> `$0` will be replaced by the entire file name (including the extension). This is useful for copying/moving files without renaming them.
 
 ***
 
