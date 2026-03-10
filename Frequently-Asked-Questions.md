@@ -13,8 +13,12 @@ Additionally, the following permissions are included in the app manifest but onl
 
 ### What are some use-cases for FileFlow?
 
-Personally, I use FileFlow to re-organize files exported from various FOSS apps I use. They all have their own conventions and flavors, but I need a standard format for mirroring/cloud backups. This is what FileFlow is _made_ for.
+Personally, I use the `MOVE` action to re-organize files exported from various FOSS apps I use. They all have their own conventions and flavors, but I need a standard format for mirroring/cloud backups. This is what FileFlow is _made_ for.
 
 1. `AntennaPodBackup-\d{4}-\d{2}-\d{2}\.db` 🠂 `antennapod.db`
 2. `Loop Habits Backup \d{4}-\d{2}-\d{2} \d{6}\.db\.bin` 🠂 `habits.db`
 3. `TubularData-\d{8}_\d{6}\.zip` 🠂 `tubular.zip`
+
+Also, the `DELETE_STALE` action helps clean up single-use downloads, like APKs.
+
+4. `.*apk` after 30 days
