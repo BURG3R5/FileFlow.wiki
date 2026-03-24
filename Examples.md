@@ -47,10 +47,13 @@ antennapod.db
 tubular${date}.zip
 ```
 
-> [!IMPORTANT]
+> [!TIP]
 > `${folder}` is a special reference which will contain the name of the direct parent of the file being considered. This is useful for "flattening" rules (i.e., rules which scan subfolders, but don't recreate structure).
 > 
 > Example: for the file `/storage/emulated/0/Foo/Bar/Baz.png`, `${folder}` will be replaced by `Bar`.
+
+> [!TIP]
+> `${uuid}` is a special reference which will be replaced by a random UUIDv4 (like `5658d008-940a-433c-9c6a-fdcee41e6552`, for instance). This is useful when you wish to prevent collisions and/or anonymize names.
 
 #### Dynamic template (indexed references)
 
