@@ -59,7 +59,7 @@ tubular$1.zip
 ```
 
 > [!TIP]
-> `$0` will be replaced by the entire file name (including the extension). This is useful for copying/moving files without renaming them.
+> `$0` will be replaced by the source file's name (including the extension). This is useful for copying/moving files without renaming them.
 
 ***
 
