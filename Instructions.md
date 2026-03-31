@@ -14,6 +14,9 @@
     6. Choose whether any conflicting files should be overwritten (if not, conflict will cause the flow to fail).
 4. For the `DELETE_STALE` action:
     1. Choose how many days a file must remain unmodified for, in order to be marked as stale and thus deleted.
+5. Select a schedule type. Default is "Periodic".
+6. For a "Periodic" schedule, choose an interval. Select the unit of time (minute, hour, or day), then enter a quantity.
+7. For a "Cron-like" schedule, enter a cron expression. Refer to the [examples](https://github.com/BURG3R5/FileFlow/wiki/Cron-Examples) for more information.
 
 ### Managing rules
 
