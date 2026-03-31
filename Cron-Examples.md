@@ -1,4 +1,4 @@
-For each rule, (you can) enter a cron expression to precisely control the execution time and frequency. This requires the app to be exempt from background usage restrictions.
+For each rule, you can enter a cron expression to precisely control the execution time and frequency. This requires the app to be exempt from background usage restrictions.
 
 Refer to cron.help for [more examples](https://cron.help/examples) as well as a [builder](https://cron.help/).
 
