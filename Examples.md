@@ -25,7 +25,7 @@ AntennaPodBackup(.*)\.db
 #### Target files while extracting information to be used in the template (see below)
 
 ```regex
-TubularData-(?<date>\d{8})_(?<time>\d{6})\.zip
+TubularData-(?<Date>\d{8})_(?<Time>\d{6})\.zip
 ```
 
 ## Templates
@@ -44,16 +44,21 @@ antennapod.db
 #### Dynamic template (named references)
 
 ```
-tubular${date}.zip
+tubular${Date}.zip
 ```
 
 > [!TIP]
-> `${folder}` is a special reference which will contain the name of the direct parent of the file being considered. This is useful for "flattening" rules (i.e., rules which scan subfolders, but don't recreate structure).
+> FileFlow implements several special references to make it easier to manage your files.
 > 
-> Example: for the file `/storage/emulated/0/Foo/Bar/Baz.png`, `${folder}` will be replaced by `Bar`.
-
-> [!TIP]
-> `${uuid}` is a special reference which will be replaced by a random UUIDv4 (like `5658d008-940a-433c-9c6a-fdcee41e6552`, for instance). This is useful when you wish to prevent collisions and/or anonymize names.
+> 1. `${folder}` will be replaced by the name of the direct parent of the file being considered.
+>     - This is useful for "flattening" rules (i.e., rules which scan subfolders, but don't recreate structure).
+>     - Example: for the file `/storage/emulated/0/Foo/Bar/Baz.png`, `${folder}` will be replaced by `Bar`.
+> 2. `${extension}` will be replaced by the source file's extension.
+> 3. `${date}`/`${time}` will be replaced by the date/time at the time of execution.
+>     - The format will be ISO-8601: `2011-12-03` or `10:15:30`.
+>     - To customize the format, refer to [this table](https://developer.android.com/reference/java/time/format/DateTimeFormatter#patterns) and use the special reference `${datetime:YOUR_FORMAT_HERE}`.
+> 4. `${uuid}` will be replaced by a random UUIDv4 (like `5658d008-940a-433c-9c6a-fdcee41e6552`, for instance).
+>     - This is useful when you wish to prevent collisions and/or anonymize names.
 
 #### Dynamic template (indexed references)
 
