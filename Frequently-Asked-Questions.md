@@ -12,6 +12,8 @@ Additionally, the following permissions are included in the app manifest but onl
   - Unrestricted background execution lets FileFlow execute rules exactly according to their schedules.
 - [WRITE_EXTERNAL_STORAGE](https://developer.android.com/reference/android/Manifest.permission#WRITE_EXTERNAL_STORAGE)/[MANAGE_EXTERNAL_STORAGE](https://developer.android.com/reference/android/Manifest.permission#MANAGE_EXTERNAL_STORAGE) - for targeting protected locations
 
+Other permissions may be used by libraries to manage tasks, such as periodic background execution of rules.
+
 ### What are some use-cases for FileFlow?
 
 Personally, I use the `MOVE` action to re-organize files exported from various FOSS apps I use. They all have their own conventions and flavors, but I need a standard format for mirroring/cloud backups. This is what FileFlow is _made_ for.
