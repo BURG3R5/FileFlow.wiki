@@ -14,9 +14,11 @@
     6. Choose whether any conflicting files should be overwritten (if not, conflict will cause the flow to fail).
 4. For the `DELETE_STALE` action:
     1. Choose how many days a file must remain unmodified for, in order to be marked as stale and thus deleted.
-5. Select a schedule type. Default is "Periodic".
-6. For a "Periodic" schedule, choose an interval. Select the unit of time (minute, hour, or day), then enter a quantity.
-7. For a "Cron-like" schedule, enter a cron expression. Refer to the [examples](https://github.com/BURG3R5/FileFlow/wiki/Cron-Examples) for more information.
+5. Tap "Next".
+6. Select a schedule type. Default is "Periodic".
+7. For a "Periodic" schedule, choose an interval. Select the unit of time (minute, hour, or day), then enter a quantity.
+8. For a "Cron-like" schedule, enter a cron expression. Refer to the [examples](https://github.com/BURG3R5/FileFlow/wiki/Cron-Examples) for more information.
+9. Tap "Add"/"Save".
 
 ### Managing rules
 
@@ -26,3 +28,20 @@
 ### Configuring the app
 
 Tap the ⚙ icon in the top left to head to app settings.
+
+### Creating groups
+
+1. Tap on "Manage groups" on the Settings page.
+2. Tap the ➕ icon.
+3. Provide a name for the group. The shortcut corresponding to this group will be called "Execute `${group.name}`".
+4. Choose whether you want all rules (current *and* future) to be included in the group, or only some.
+    - If you choose "Some rules", select rules from the list provided.
+5. Tap "Add"/"Save".
+
+> [!NOTE]
+> Only the first 4 app shortcuts are visible in the launcher, so the number of groups is limited.
+
+### Managing groups
+
+1. Tap on a group to expand it.
+2. The two icons correspond to "edit group" and "delete group".
