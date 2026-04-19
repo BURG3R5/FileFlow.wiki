@@ -57,8 +57,11 @@ tubular${Date}.zip
 > 3. `${date}`/`${time}` will be replaced by the date/time at the time of execution.
 >     - The format will be ISO-8601(-ish): `2011-12-03` or `11-59-59`.
 >     - To customize the format, refer to [this table](https://developer.android.com/reference/java/time/format/DateTimeFormatter#patterns) and use the special reference `${datetime:YOUR_FORMAT_HERE}`.
-> 4. `${uuid}` will be replaced by a random UUIDv4 (like `5658d008-940a-433c-9c6a-fdcee41e6552`, for instance).
+> 4. `${uuid}` will be replaced by a random UUIDv4.
 >     - This is useful when you wish to prevent collisions and/or anonymize names.
+>     - Example: `5658d008-940a-433c-9c6a-fdcee41e6552`
+> 5. `${path:SEPARATOR}` will be replaced by the "visible" path of the parent of the file being considered, with `/` replaced by the provided separator.
+>     - Example: for the file `/storage/emulated/0/Foo/Bar/Baz.png`, `${path:_}` will be replaced by `For_Bar`.
 
 #### Dynamic template (indexed references)
 
