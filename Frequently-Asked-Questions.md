@@ -4,7 +4,7 @@ No, FileFlow does not require root access to function.
 
 ### What permissions does FileFlow need and why?
 
-FileFlow dynamically requests read and write permissions for directories involved in the rules you create.
+FileFlow dynamically requests read and write permissions for directories involved in the rules you create. Other permissions may be used by libraries to manage tasks, such as periodic background execution of rules.
 
 Additionally, the following permissions are included in the app manifest but only utilized when granted/triggered by the user:
 
@@ -12,7 +12,9 @@ Additionally, the following permissions are included in the app manifest but onl
   - Unrestricted background execution lets FileFlow execute rules exactly according to their schedules.
 - [WRITE_EXTERNAL_STORAGE](https://developer.android.com/reference/android/Manifest.permission#WRITE_EXTERNAL_STORAGE)/[MANAGE_EXTERNAL_STORAGE](https://developer.android.com/reference/android/Manifest.permission#MANAGE_EXTERNAL_STORAGE) - for targeting protected locations
 
-Other permissions may be used by libraries to manage tasks, such as periodic background execution of rules.
+Some builds (`debug`, `nightly`, and `releaseWithNetwork`) also contain the following permissions:
+
+- [INTERNET](https://developer.android.com/reference/android/Manifest.permission#INTERNET) - to connect to SFTP servers, to perform "remote" actions
 
 ### What are some use-cases for FileFlow?
 
